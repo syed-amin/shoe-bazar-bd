@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoe Bazar BD — Step Into Style | Shoes Online in Bangladesh</title>
+<meta name="description" content="Shoe Bazar BD — Running, Sneakers, Formal, Football, Sandals & Boots from Nike, Adidas, Puma, Bata, Apex and more. Cash on Delivery all over Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'%3E%3Cpath d='M8 42c10-1 16-4 22-10l6-7 4 5 16 6c3 1 4 3 4 6H8z' fill='%23c8f31d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <span>🚚 Free delivery inside Dhaka on orders over ৳3,000</span>
+  <span class="topbar-sep">•</span>
+  <span>Cash on Delivery &amp; bKash accepted</span>
+  <span class="topbar-sep hide-sm">•</span>
+  <span class="hide-sm">Hotline: 09612-345678</span>
+</div>
+
+<header class="header" id="header">
+  <div class="container header-in">
+    <a class="logo" href="#" aria-label="Shoe Bazar BD home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img" aria-label="Shoe Bazar BD logo">
+          <path d="M6 44c11-1 18-5 25-12l7-8 5 6 13 5c4 1.5 6 4 6 9H6z" fill="currentColor"/>
+          <path d="M34 26l5 5M39 21l5 6" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+          <path d="M6 50h56" stroke="#ff5a1f" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="logo-text">SHOE<em>BAZAR</em><small>BD • STEP INTO STYLE</small></span>
+    </a>
+
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="Search shoes, brands… e.g. Nike Air" aria-label="Search products">
+    </div>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist" title="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9C.4 8.9 2.3 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.5 0 5.4 3.9 3.8 7-2.5 4.4-10 9-10 9z" transform="scale(.92) translate(1,0)"/></svg>
+        <span class="badge-count" id="wishCount" hidden>0</span>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2A2 2 0 0 0 9.4 18h8.9a2 2 0 0 0 2-1.6L22 8H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21" r="1.6"/><circle cx="18" cy="21" r="1.6"/></svg>
+        <span class="cart-label">Cart</span>
+        <span class="badge-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="cat-nav container" id="catNav" aria-label="Categories"></nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+    <div class="container hero-in">
+      <div class="hero-copy">
+        <span class="hero-kicker">🔥 New Season Drop — Up to 40% OFF</span>
+        <h1>RUN FASTER.<br><span class="volt">LOOK SHARPER.</span></h1>
+        <p>Original-style running shoes, sneakers, formal shoes, football boots, sandals &amp; boots from the world's top brands — delivered anywhere in Bangladesh.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-volt">Shop Now ↓</a>
+          <button class="btn btn-ghost" data-goto-cat="Running">Running Collection</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>60+</strong><small>Styles</small></div>
+          <div><strong>8</strong><small>Top Brands</small></div>
+          <div><strong>64</strong><small>Districts Delivery</small></div>
+          <div><strong>4.8★</strong><small>Customer Rating</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-shoe" id="heroShoe"></div>
+        <div class="hero-ring"></div>
+        <span class="float-chip fc1">Nike Air Zoom</span>
+        <span class="float-chip fc2">৳14,999</span>
+        <span class="float-chip fc3">★ 4.9</span>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features container">
+    <div class="feature"><span>🚚</span><div><strong>Fast Delivery</strong><small>Dhaka 24h • Nationwide 2–4 days</small></div></div>
+    <div class="feature"><span>💵</span><div><strong>Cash on Delivery</strong><small>Pay when you receive</small></div></div>
+    <div class="feature"><span>↩️</span><div><strong>Easy Size Exchange</strong><small>7-day size exchange</small></div></div>
+    <div class="feature"><span>✅</span><div><strong>Quality Checked</strong><small>Every pair inspected</small></div></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop container" id="shop">
+    <div class="shop-head">
+      <div>
+        <h2>Shop Shoes</h2>
+        <p id="resultInfo">Showing all shoes</p>
+      </div>
+      <div class="toolbar">
+        <label class="select-wrap">Brand
+          <select id="brandFilter" aria-label="Filter by brand"><option value="All">All Brands</option></select>
+        </label>
+        <label class="select-wrap">Sort
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="popular">Popularity</option>
+            <option value="low">Price: Low → High</option>
+            <option value="high">Price: High → Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="chip-row" id="chipRow" aria-label="Category filters"></div>
+    <div class="grid" id="productGrid"></div>
+    <div class="empty" id="emptyState" hidden>
+      <div class="empty-art">👟</div>
+      <h3>No shoes found</h3>
+      <p>Try a different search, brand or category.</p>
+      <button class="btn btn-volt" id="resetFilters">Reset Filters</button>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="promo container">
+    <div class="promo-card promo-a">
+      <h3>Football Boots Fest ⚽</h3>
+      <p>Mercurial, Predator &amp; Future — match-ready boots from ৳4,999.</p>
+      <button class="btn btn-dark" data-goto-cat="Sports">Shop Football</button>
+    </div>
+    <div class="promo-card promo-b">
+      <h3>Formal &amp; Office 👔</h3>
+      <p>Leather oxfords, derbies &amp; loafers for a sharp professional look.</p>
+      <button class="btn btn-dark" data-goto-cat="Formal">Shop Formal</button>
+    </div>
+    <div class="promo-card promo-c">
+      <h3>Creator</h3>
+      <div class="creator-mini">
+        <img src="img/creator.svg" alt="Syed Amin Hussain" onerror="this.style.display='none'">
+        <div><strong>Created by<br>Syed Amin Hussain</strong><small>Inventory Executive | Digital Marketing Specialist</small></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo logo-light" href="#">
+        <span class="logo-mark"><svg viewBox="0 0 64 64"><path d="M6 44c11-1 18-5 25-12l7-8 5 6 13 5c4 1.5 6 4 6 9H6z" fill="currentColor"/><path d="M6 50h56" stroke="#ff5a1f" stroke-width="4" stroke-linecap="round"/></svg></span>
+        <span class="logo-text">SHOE<em>BAZAR</em><small>BD • STEP INTO STYLE</small></span>
+      </a>
+      <p>Bangladesh's sporty shoe destination. Quality shoes, honest BDT prices, delivery to all 64 districts.</p>
+      <div class="creator-badge">
+        <img src="img/creator.svg" alt="Creator — Syed Amin Hussain" onerror="this.style.display='none'">
+        <span>Created by <strong>Syed Amin Hussain</strong></span>
+      </div>
+    </div>
+    <div><h4>Categories</h4><ul id="footerCats"></ul></div>
+    <div><h4>Brands</h4><ul id="footerBrands"></ul></div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li>Delivery: Dhaka ৳60 • Outside ৳120</li>
+        <li>Free Dhaka delivery over ৳3,000</li>
+        <li>7-day size exchange</li>
+        <li>Hotline: 09612-345678</li>
+        <li>Email: support@shoebazarbd.example</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© <span id="year"></span> Shoe Bazar BD. All rights reserved.</span>
+    <span>Demo storefront project • Prices in BDT (৳)</span>
+  </div>
+</footer>
+
+<!-- QUICK VIEW -->
+<div class="modal" id="quickModal" hidden>
+  <div class="modal-backdrop" data-close-quick></div>
+  <div class="modal-box quick-box" role="dialog" aria-modal="true" aria-label="Product quick view">
+    <button class="modal-x" data-close-quick aria-label="Close">✕</button>
+    <div id="quickContent"></div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="drawer-wrap" id="cartWrap" hidden>
+  <div class="modal-backdrop" data-close-cart></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h3>🛒 Your Cart <span id="drawerCount"></span></h3>
+      <button class="modal-x static" data-close-cart aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+</div>
+
+<!-- CHECKOUT -->
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-backdrop" data-close-checkout></div>
+  <div class="modal-box checkout-box" role="dialog" aria-modal="true" aria-label="Checkout">
+    <button class="modal-x" data-close-checkout aria-label="Close">✕</button>
+    <div id="checkoutContent"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
